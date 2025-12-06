@@ -1,0 +1,43 @@
+# ========== Unity Specific ==========
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+UserSettings/
+Packages/com.unity.package-manager-ui/
+Assets/AssetStoreTools*
+
+# ========== Visual Studio / JetBrains ==========
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.tmp
+*.vs/
+.vscode/
+*.pidb
+*.booproj
+*.svd
+
+# ========== OS Generated ==========
+.DS_Store
+Thumbs.db
+
+# ========== Builds ==========
+*.apk
+*.aab
+*.exe
+*.app
+*.iso
+
+# ========== Crash Reports ==========
+sysinfo.txt
+
+# ========== Misc ==========
+*.mdb
+*.pdb
+*.opendb
+*.VC.db
